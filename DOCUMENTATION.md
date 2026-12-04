@@ -243,7 +243,6 @@ Tested behaviour is consistent across Chrome, Firefox, Edge, and Safari, as the 
 
 ## 8. Screenshots of the Working Application
 
-s
 ---
 
 ### Screenshot 1 — Initial load with sample tasks
@@ -272,7 +271,7 @@ s
 
 ## 9. GitHub Repository Link
 
-https://github.com/markmakumi57-netizen/simple-trask-tracker.git
+https://github.com/markmakumi57-netizen/simple-task-tracker.git
 
 To push the project to GitHub for the first time:
 
